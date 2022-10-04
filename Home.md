@@ -1,2 +1,2 @@
-[Diagrammes](Diagrammes)  
-[Prototype](Prototype)
+* [Diagrammes](Diagrammes)  
+* [Prototype](Prototype)
