@@ -1,5 +1,5 @@
 # Présentations de groupe
-* [Présentations de groupe](Présentations de groupe) 
+* [Présentations de groupe](Présentations) 
 
 # PP1
 * [Diagrammes](Diagrammes)  
