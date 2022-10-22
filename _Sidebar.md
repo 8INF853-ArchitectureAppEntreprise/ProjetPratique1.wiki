@@ -6,9 +6,9 @@
   * [Storyboard](Storyboard)
 * **PP2**
   * [Diagrammes](Diagrammes2)
-       * Vue logique 1 : [diagramme de contexte](diagrammeContexte)  
-       * Vue déploiement (physique) : [diagramme de déploiement](diagrammeDeploiement)  
-* Vue développement : [diagramme de composants](diagrammeComposants)  
-* Vue logique 2 : [diagramme de classes ](diagrammeClasses)  
-* Vue processus : diagramme de séquence [diagramme de séquence](diagrammeSequence)  
+       * [Contexte](diagrammeContexte)  
+       * [déploiement](diagrammeDeploiement)  
+       * [Composants](diagrammeComposants)  
+       * [Classes](diagrammeClasses)  
+       * [Séquence](diagrammeSequence)  
 * **PP3**
