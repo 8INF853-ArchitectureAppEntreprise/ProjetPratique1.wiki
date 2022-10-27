@@ -7,9 +7,7 @@ Pour de nombreuses user-story l'une des premières étapes est de valider les do
 Il y a plusieurs algorithme à définir pour cette action. Donc le patron Stratégie répond à cette problématique
 
 ## Communication avec les modules externes
-![adapter](https://user-images.githubusercontent.com/24873705/198327970-6096f4a3-bc31-4edc-8aec-e765d742de66.png)
-
-![adapterRepository](https://user-images.githubusercontent.com/24873705/198414442-1d2d2aba-6c2e-4fa3-ac8d-778660c72e31.png)
+![adapter](https://user-images.githubusercontent.com/24873705/198414569-207f2183-20f6-4f58-a031-ed6ecd6d375e.png)
 
 Pour envoyer des mails où persister des informations en base de données nous allons utiliser des librairies externes. Afin de protéger le coeur de notre application la communication avec la librairie externe se fera à travers un adaptateur.  
 Nous avons choisis cette solution car :
