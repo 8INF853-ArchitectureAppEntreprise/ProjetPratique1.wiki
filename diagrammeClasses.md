@@ -25,6 +25,6 @@ Nous avons choisis cette solution car :
 
 * Au vu du diagramme BPMN on où remarque un enchainement d'action menant soit à la suite du processus soit à l'échec  
 * On peut ainsi modéliser les actions par un ensemble de Pipeline  
-* Et comme chaque cas d'utilisation peut être amené à évoluer dans le futur  
+* Et comme les étapes de la pipeline peut être amenées à évoluer dans le futur  
 * Le design pattern [Chaîne de responsabilité](https://refactoring.guru/fr/design-patterns/chain-of-responsibility) nous offre une solution pour notre conception  
 
