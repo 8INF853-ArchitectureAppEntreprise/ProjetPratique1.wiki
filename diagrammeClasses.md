@@ -28,6 +28,6 @@ Nous avons choisis cette solution car :
 * Et comme les étapes de la pipeline peut être amenées à évoluer dans le futur  
 * Le design pattern [Chaîne de responsabilité](https://refactoring.guru/fr/design-patterns/chain-of-responsibility) nous offre une solution pour notre conception  
 
-### Création d'un com
+### Création d'un compte
 ![accountCreation](https://user-images.githubusercontent.com/24873705/198415200-fa308907-20a8-4542-8e19-7717234ac41d.png)
-pte
+
