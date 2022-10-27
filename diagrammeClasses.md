@@ -22,9 +22,9 @@ Nous avons choisis cette solution car :
 ![entite](https://user-images.githubusercontent.com/24873705/198411798-1d91bfe4-fccc-42aa-ac43-e24e746a183f.png)
 
 ## Les UseCases
-* Au vu du diagramme BPMN on où remarque un enchainement d'action menant soit à la suite du processus soit à l'échec
-* On peut ainsi modéliser les actions par un ensemble de Pipeline 
 
-* Et comme chaque cas d'utilisation peut être amené à évoluer dans le futur
-* Le design pattern [Chaîne de responsabilité](https://refactoring.guru/fr/design-patterns/chain-of-responsibility) nous offre une solution pour notre conception
+* Au vu du diagramme BPMN on où remarque un enchainement d'action menant soit à la suite du processus soit à l'échec  
+* On peut ainsi modéliser les actions par un ensemble de Pipeline  
+* Et comme chaque cas d'utilisation peut être amené à évoluer dans le futur  
+* Le design pattern [Chaîne de responsabilité](https://refactoring.guru/fr/design-patterns/chain-of-responsibility) nous offre une solution pour notre conception  
 
