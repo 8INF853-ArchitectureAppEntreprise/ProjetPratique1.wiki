@@ -19,7 +19,8 @@ Nous avons choisis cette solution car :
 * Cette couche est la couche centrale et ne dépend d'aucune autre couche
 * Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
 
-![entite](https://user-images.githubusercontent.com/24873705/198411798-1d91bfe4-fccc-42aa-ac43-e24e746a183f.png)
+![entite](https://user-images.githubusercontent.com/24873705/199254968-9e5d0b6a-5199-43e7-b1f8-a76ce63f5941.png)
+
 
 ## Les UseCases
 
