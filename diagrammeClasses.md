@@ -33,7 +33,7 @@ Tous les cas d'utilisation :
 * Sont commandés par un Contrôleur
 L'objectif est de n'avoir que des dépendances vers l'intérieur : Contrôleur --> UseCase --> Entity
 
-### Payer une facture
+### Service Facture
 ![factureService](https://user-images.githubusercontent.com/24873705/200181506-23b64bf8-0bf1-4c4f-9f05-6353bbad714f.png)
 
 Le cas d'utilisation `FactureService` doit permettre de :
