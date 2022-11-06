@@ -41,16 +41,20 @@ Le cas d'utilisation `FactureService` doit permettre de :
 * Lire une facture (_R_
 * Editer une facture (_U_)
 * Exclure une facture (_D_)
-
 * Envoyer un mail pour informer du statut de la facture
 * Payer une facture :
-    * Cette action est plus compliquée car elle nécessite de nombreuses opération :
-        * Bloquer le compte de payeur
-        * Débiter le compte du payer
-        * Créditer le compte du destinataire
-        * Envoyer un mail
 
-#### s
+#### Payer une facture
+Est une action un peu plus complexe et nécessite d'ordonner les action à réaliser. Et si une des étapes échoue nous devons arrêter le processus
+1. Bloquer le compte de payeur
+2. Débiter le compte du payer
+3. Créditer le compte du destinataire
+4. Envoyer un mail
+
+Ainsi, une bonne solution serait d'utiliser une chaine de responsabilité pour ces actions
+
+![factureServiceHandler](https://user-images.githubusercontent.com/24873705/200183184-a09e0be7-c004-4ae3-b0c9-77fdf4a30d14.png)
+
 
 
 
