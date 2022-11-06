@@ -6,6 +6,13 @@
 Pour de nombreuses user-story l'une des premières étapes est de valider les données renseignées par l'utilisateur.  
 Il y a plusieurs algorithme à définir pour cette action. Donc le patron Stratégie répond à cette problématique
 
+## Les entités
+* Cette couche est la couche centrale et ne dépend d'aucune autre couche
+* Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
+
+![entite](https://user-images.githubusercontent.com/24873705/200181355-5744cfaa-78c6-416b-89d0-601d03cab571.png)
+
+
 ## Communication avec les modules externes
 ![adapter](https://user-images.githubusercontent.com/24873705/198414717-4fc934b8-67fa-40b8-aaef-2476d51dfe76.png)
 
@@ -15,11 +22,6 @@ Nous avons choisis cette solution car :
 * Si nous décidons d'utiliser une autre librairie qui ne respecte pas les interfaces JDBC ou SMTP alors seule la classe Adaptateur devra être adaptée. La classe `SendMail` reste inchangée
 * **Ainsi avec cette option, le coeur restera inchangé quelque soit les choix et directive sur les librairies externes**
 
-## Les entités
-* Cette couche est la couche centrale et ne dépend d'aucune autre couche
-* Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
-
-![entite](https://user-images.githubusercontent.com/24873705/199254968-9e5d0b6a-5199-43e7-b1f8-a76ce63f5941.png)
 
 
 ## Les UseCases
