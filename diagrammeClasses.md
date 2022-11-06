@@ -26,11 +26,31 @@ Nous avons choisis cette solution car :
 
 ## Les UseCases
 
-* Au vu du diagramme BPMN on où remarque un enchainement d'action menant soit à la suite du processus soit à l'échec  
-* On peut ainsi modéliser les actions par un ensemble de Pipeline  
-* Et comme les étapes de la pipeline peut être amenées à évoluer dans le futur  
-* Le design pattern [Chaîne de responsabilité](https://refactoring.guru/fr/design-patterns/chain-of-responsibility) nous offre une solution pour notre conception  
+Tous les cas d'utilisation : 
+* Implémentent une interface
+* Communiquent avec leur entité
+* Demandent à la base de données de récupérer cette entité
+* Sont commandés par un Contrôleur
+L'objectif est de n'avoir que des dépendances vers l'intérieur : Contrôleur --> UseCase --> Entity
 
-### Création d'un compte
-![accountCreation](https://user-images.githubusercontent.com/24873705/198415200-fa308907-20a8-4542-8e19-7717234ac41d.png)
+### Payer une facture
+![factureService](https://user-images.githubusercontent.com/24873705/200181506-23b64bf8-0bf1-4c4f-9f05-6353bbad714f.png)
+
+Le cas d'utilisation `FactureService` doit permettre de :
+* Créer une facture (_C_)
+* Lire une facture (_R_
+* Editer une facture (_U_)
+* Exclure une facture (_D_)
+
+* Envoyer un mail pour informer du statut de la facture
+* Payer une facture :
+    * Cette action est plus compliquée car elle nécessite de nombreuses opération :
+        * Bloquer le compte de payeur
+        * Débiter le compte du payer
+        * Créditer le compte du destinataire
+        * Envoyer un mail
+
+#### s
+
+
 
