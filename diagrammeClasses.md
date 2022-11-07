@@ -53,11 +53,10 @@ La création d'un compte va se faire dans un service à part. Un deuxième servi
 
 ![CreateCompteService](https://user-images.githubusercontent.com/24873705/200327928-3b94b119-ffa3-4c17-a3d9-fa9901d3183f.png)
 
-Les données doivent être validée. Précédemment nous voulions créer nos propres `Validator` en suivant un patron Stratégie mais vous nous avez conseillez de voir s'il existe des librairies. Nous allons donc opter pour cette solution.
+Les données doivent être valides. Précédemment nous voulions créer nos propres `Validator` en suivant un patron Stratégie mais vous nous avez conseillez de voir s'il existe des librairies. Nous allons donc opter pour cette solution.
 Étant donné, que nous devons fournir les "regex" permettant la validation nous allons créer des classes dans le coeur de notre application nommées `ConstraintValidator`
 
 
-![CreateCompteService](https://user-images.githubusercontent.com/24873705/200328580-ca4e5109-97e0-4242-9503-272503b133ab.png)
 
 ## Utilisation d'un compte
 Ce deuxième service permet d'administrer le compte : éditer des informations, le supprimer, se connecter, etc ...
