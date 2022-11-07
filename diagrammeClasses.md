@@ -50,13 +50,14 @@ Ainsi, une bonne solution serait d'utiliser une chaine de responsabilité pour c
 ## Créer un compte
 La création d'un compte va se faire dans un service à part. Un deuxième service `CompteService` permettra d'administrer le compte.
 
-![CreateCompteService](https://user-images.githubusercontent.com/24873705/200331512-4b5b6148-76aa-4a5b-a6da-1a24372774e7.png)
+![CreateCompteService](https://user-images.githubusercontent.com/24873705/200332136-79441f96-be1e-4a9a-8ce8-69f1484a640a.png)
+
 
 ### Validation des données
 Les données doivent être valides. Précédemment nous voulions créer nos propres `Validator` en suivant un patron Stratégie mais vous nous avez conseillez de voir s'il existe des librairies. Nous allons donc opter pour cette solution.
 Étant donné, que nous devons fournir les "regex" permettant la validation nous allons créer des classes dans le coeur de notre application nommées `ConstraintValidator`
 
-### L'énumération
+### Validation du compte
 Nous avons une contrainte que le compte doit être validé par mail. Ainsi on peut définir deux états dans l'énumération `Attente`, `Valide`. Ce qui permettra par la suite de stockée en base de données cette état et ne donner l'accès au compte seulement si l'état est égal à `Valide`
 
 ## Utilisation d'un compte
@@ -69,8 +70,8 @@ On y retrouve `ConstraintValidator` qui permettra ici de :
 * De vérifier en cas d'update du compte si les informations sont correctes
 
 ## Transfert d'argent
+![transactionService](https://user-images.githubusercontent.com/24873705/200332594-a912f957-3482-410e-9026-8d685cc4baac.png)
 
-![transactionService](https://user-images.githubusercontent.com/24873705/200330967-5c076525-1dec-4ecb-ad02-4e0c45881114.png)
 
 Une transaction est liée :
 * Au compte de l'émetteur
