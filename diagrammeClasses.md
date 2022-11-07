@@ -50,12 +50,14 @@ Ainsi, une bonne solution serait d'utiliser une chaine de responsabilité pour c
 ## Créer un compte
 La création d'un compte va se faire dans un service à part. Un deuxième service `CompteService` permettra d'administrer le compte.
 
-![CreateCompteService](https://user-images.githubusercontent.com/24873705/200327928-3b94b119-ffa3-4c17-a3d9-fa9901d3183f.png)
+![CreateCompteService](https://user-images.githubusercontent.com/24873705/200331512-4b5b6148-76aa-4a5b-a6da-1a24372774e7.png)
 
+### Validation des données
 Les données doivent être valides. Précédemment nous voulions créer nos propres `Validator` en suivant un patron Stratégie mais vous nous avez conseillez de voir s'il existe des librairies. Nous allons donc opter pour cette solution.
 Étant donné, que nous devons fournir les "regex" permettant la validation nous allons créer des classes dans le coeur de notre application nommées `ConstraintValidator`
 
-
+### L'énumération
+Nous avons une contrainte que le compte doit être validé par mail. Ainsi on peut définir deux états dans l'énumération `Attente`, `Valide`. Ce qui permettra par la suite de stockée en base de données cette état et ne donner l'accès au compte seulement si l'état est égal à `Valide`
 
 ## Utilisation d'un compte
 Ce deuxième service permet d'administrer le compte : éditer des informations, le supprimer, se connecter, etc ...
