@@ -16,7 +16,14 @@ Nous avons choisis cette solution car :
 
 
 # Les UseCases
+## Identification des UseCases
+Le diagramme [BPMN](Diagrammes) créé lors de la précédente itération nous permet d'identifier facilement les cas d'utilisation : 
+* Gérer les factures
+* Créer un compte
+* Utiliser un compte
+* Créer des transfert d'argent
 
+## Architecture générale d'un UseCase
 Tous les cas d'utilisation : 
 * Implémentent une interface
 * Communiquent avec leur entité
@@ -47,7 +54,7 @@ Ainsi, une bonne solution serait d'utiliser une chaine de responsabilité pour c
 ![factureServiceHandler](https://user-images.githubusercontent.com/24873705/200183184-a09e0be7-c004-4ae3-b0c9-77fdf4a30d14.png)
 
 
-## Créer un compte
+## Service création d'un compte
 La création d'un compte va se faire dans un service à part. Un deuxième service `CompteService` permettra d'administrer le compte.
 
 ![CreateCompteService](https://user-images.githubusercontent.com/24873705/200332136-79441f96-be1e-4a9a-8ce8-69f1484a640a.png)
@@ -60,7 +67,7 @@ Les données doivent être valides. Précédemment nous voulions créer nos prop
 ### Validation du compte
 Nous avons une contrainte que le compte doit être validé par mail. Ainsi on peut définir deux états dans l'énumération `Attente`, `Valide`. Ce qui permettra par la suite de stockée en base de données cette état et ne donner l'accès au compte seulement si l'état est égal à `Valide`
 
-## Utilisation d'un compte
+## Service utilisation d'un compte
 Ce deuxième service permet d'administrer le compte : éditer des informations, le supprimer, se connecter, etc ...
 
 ![CompteService](https://user-images.githubusercontent.com/24873705/200329099-9ee94128-6fcf-46da-91a6-1f849dbb409a.png)
@@ -69,7 +76,7 @@ On y retrouve `ConstraintValidator` qui permettra ici de :
 * Vérifier si le mot de passe saisi et identique au mot de passe en base de données
 * De vérifier en cas d'update du compte si les informations sont correctes
 
-## Transfert d'argent
+## Service transfert d'argent
 ![transactionService](https://user-images.githubusercontent.com/24873705/200332594-a912f957-3482-410e-9026-8d685cc4baac.png)
 
 
