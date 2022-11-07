@@ -2,8 +2,7 @@
 * Cette couche est la couche centrale et ne dépend d'aucune autre couche
 * Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
 
-![entite](https://user-images.githubusercontent.com/24873705/200181355-5744cfaa-78c6-416b-89d0-601d03cab571.png)
-
+![entite](https://user-images.githubusercontent.com/24873705/200330434-63f08f4a-a29d-4610-a020-6d47020e9cd5.png)
 
 # Communication avec les modules externes
 ![adapter](https://user-images.githubusercontent.com/24873705/198414717-4fc934b8-67fa-40b8-aaef-2476d51dfe76.png)
@@ -67,3 +66,10 @@ On y retrouve `ConstraintValidator` qui permettra ici de :
 * Vérifier si le mot de passe saisi et identique au mot de passe en base de données
 * De vérifier en cas d'update du compte si les informations sont correctes
 
+## Transfert d'argent
+
+![transactionService](https://user-images.githubusercontent.com/24873705/200330967-5c076525-1dec-4ecb-ad02-4e0c45881114.png)
+
+Une transaction est liée :
+* Au compte de l'émetteur
+* Et on doit spécifier le destinataire qui est aussi un `Compte`
