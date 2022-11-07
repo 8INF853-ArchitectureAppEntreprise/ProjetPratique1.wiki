@@ -89,6 +89,8 @@ Afin de simplifier la lecture, nous n'avons pas représenté :
 * l'ensemble des flèches entre les `Service` et les `Repository`
 * l'ensemble des interfaces `Repository`
 * l'ensemble des DTOs
+* les énumérations
+* la chaine de responsabilité pour le service `FactureService`
 * l'utilisation des librairies externe JDBC et SMTP
 
 ![globale](https://user-images.githubusercontent.com/24873705/200336389-06cb78dd-d0cc-43d1-bf84-dab99d47bb3c.png)
