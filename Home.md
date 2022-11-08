@@ -9,6 +9,9 @@
 # PP2
 * [Introduction](IntroductionPP2)
 * [Exigences du système](ExigencesSysteme)
+    * [Liste de exigences fonctionnelles](Fonctionelles)
+    * [Scenarios](Scenarios)
+    * [Liste de exigences non fonctionnelles)(NonFonctionelles)
 * [Projet d'architecture](Diagrammes2)
      * [Contexte](diagrammeContexte)  
      * [Déploiement](diagrammeDeploiement)  
@@ -17,3 +20,5 @@
      * [Séquence](diagrammeSequence)  
      * [Architecture](architecture)
 * [Exécution](execution)
+    * [WBS](WBS)
+    * [Feuille de route](Feuille de route)
