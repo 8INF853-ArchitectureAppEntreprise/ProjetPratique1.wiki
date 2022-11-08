@@ -28,6 +28,7 @@ L'objectif est donc d'avoir une architecture :
 * facilement testable
 * facilement maintenable
 * facilement évolutive
+* Indépendante des modules internes (UI, database, etc ...)
 
 En effet, si on souhaite changer une librairie cela n'impactera pas le coeur de l'application (comme expliqué dans la partie Les librairies).
 De même cette architecture ce base sur des communications qu'avec des interfaces, ainsi nous aurons une inversion et une injection de dépendances qui permettra facilement de créer des bouchons (stubs) pour nos tests.
