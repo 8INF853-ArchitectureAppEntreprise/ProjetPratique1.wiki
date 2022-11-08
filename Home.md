@@ -9,6 +9,7 @@
 # PP2
 * [Introduction](IntroductionPP2)
 * [Exigences du système](ExigencesSysteme)
+    * [BPMN et Cas d'utilisation V2](BPMNV2)
     * [Liste de exigences fonctionnelles](Fonctionelles)
     * [Scenarios](Scenarios)
     * [Liste de exigences non fonctionnelles](NonFonctionelles)
