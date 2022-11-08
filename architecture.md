@@ -32,3 +32,7 @@ L'objectif est donc d'avoir une architecture :
 
 En effet, si on souhaite changer une librairie cela n'impactera pas le coeur de l'application (comme expliqué dans la partie Les librairies).
 De même cette architecture ce base sur des communications qu'avec des interfaces, ainsi nous aurons une inversion et une injection de dépendances qui permettra facilement de créer des bouchons (stubs) pour nos tests.
+
+# Conclusion
+
+Ainsi, cette architecture correspond parfaitement aux enjeux décrits dans l'introduction.
