@@ -11,7 +11,7 @@ Le schéma suivant montre des différentes entités qui vont intervenir dans des
 Nous devons préserver les entités de toute altération. Elles sont le coeur de notre application et ne doivent communiquer qu'entres-elle. En effet, les entités n'ont pas connaissance de comment elles vont être utilisée. Ce sont par définition des objets autonomes.
 
 ## Les UseCase
-Ils sont utilisés une ou plusieurs entités pour réaliser une action. Ils permettent la coordination des entités entres-elles afin de fournir un résultat à l'utilisateur. Les UseCase peuvent être lié à des librairies. Par exemple pour enregistrer une nouvel utilisateur l'UseCase devra s'assurer de sa persistance.
+Ils sont utilisés par une ou plusieurs entités pour réaliser une action. Ils permettent la coordination des entités entres-elles afin de fournir un résultat à l'utilisateur. Les UseCase peuvent être lié à des librairies. Par exemple pour enregistrer une nouvel utilisateur l'UseCase devra s'assurer de sa persistance.
 
 Dans notre application, le diagramme BPMN nous permet d'identifier facilement quels seront ces cas d'utilisation
 
