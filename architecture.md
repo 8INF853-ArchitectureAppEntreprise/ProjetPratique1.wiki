@@ -6,3 +6,4 @@ Comme évoqué dans l'Architecture générale, nous ne sommes pas dépendants de
 * [Persistance des données](Persistance)
 * [Validation des données](ValidationDonnees)
 * [Securité](Sécurité)
+* [Tester l'application](Tester)
