@@ -1,3 +1,7 @@
+# Préambule
+
+Afin de mieux comprendre comment les classes suivantes ont été crées il est préférable d'avoir lu [la partie sur l'architecture retenue](Architecture)
+
 # Les entités
 * Cette couche est la couche centrale et ne dépend d'aucune autre couche
 * Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
