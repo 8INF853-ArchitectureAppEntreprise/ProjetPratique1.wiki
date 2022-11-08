@@ -1,3 +1,5 @@
 # Diagramme de composants
 
-![image](https://user-images.githubusercontent.com/71774936/200698434-dc276905-4874-440c-b6f3-52303952f3a2.png)
+![image](https://user-images.githubusercontent.com/71774936/200699201-098fd37d-6d08-4296-b37b-8337aa7f898c.png)
+
+Le digramme de composant ci dessus nous montre comment les composants agissent entre eux. Nous avons le client qui va interagir avec le site web ou bien l'application, et choisir l'action qu'il souhaite effectuer et selon l'action qu'il va faire un composant différent sera appeler. Au début, le client doit crée son compte ou se connecter, par la suite, si il souhaite modifier les information de sont compte il va appeler le Usercontroler, qui va ensuite stocker les nouvelle information dans la database. Si il souhaite consulter les information de son compte il appelé le composant Invoices qui va lui appeler la database pour récupérer les informations, et si il souhaite gérer des factures, c'est le composant transaction, qui va appeler la vérification pour vérifier les informations de la factures et si c'est correct interroger la database.
