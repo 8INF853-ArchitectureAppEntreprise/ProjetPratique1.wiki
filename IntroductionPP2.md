@@ -8,6 +8,6 @@ Le logiciel PrixBanque a pour objectif d'offrir à des utilisateurs un compte ba
 * Pour éditer des factures clients et les envoyer au destinataire
 
 
-Dans cet objectif, la première itération (PP1) s'est concentrée sur l'étude des fonctionnalités primaires de l'application en étudiant l'_user flow _pour chaque cas d'utilisation (diagramme BPMN) puis en proposant une maquette intuitive.
+Dans cet objectif, la première itération (PP1) s'est concentrée sur l'étude des fonctionnalités primaires de l'application en étudiant l'user flow pour chaque cas d'utilisation (diagramme BPMN) puis en proposant une maquette intuitive.
 
 Cependant, l'UI/UX ne permettra pas à elle seule de fournir le meilleur service. Ainsi en arrière plan, nous devons nous concentrer pour fournir un service sécurisée, accessible en tout temps et fiable (sans bugs). 
