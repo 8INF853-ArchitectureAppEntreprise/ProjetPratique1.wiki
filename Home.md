@@ -1,7 +1,6 @@
-# Présentations de groupe
-* [Présentations de groupe](Présentations) 
-
 # PP1
+[Présentations de groupe](Diaposivites) 
+
 * [Diagrammes](Diagrammes)  
 * [Prototype](Prototype)
 * [Storyboard](Storyboard)
