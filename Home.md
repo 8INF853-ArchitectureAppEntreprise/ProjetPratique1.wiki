@@ -1,11 +1,14 @@
 # PP1
-[Présentations de groupe](Diaposivites) 
+[Diapositives PP1](https://github.com/8INF853-ArchitectureAppEntreprise/ProjetPratique1/files/9711803/PresentationPP1.pdf)
 
 * [Diagrammes](Diagrammes)  
 * [Prototype](Prototype)
 * [Storyboard](Storyboard)
 
 # PP2
+[Diapositives PP2](https://github.com/8INF853-ArchitectureAppEntreprise/ProjetPratique1/files/9966486/PP2.pdf)
+
+
 * [Introduction](IntroductionPP2)
 * Exigences du système
     * [BPMN et Cas d'utilisation V2](BPMNV2)
