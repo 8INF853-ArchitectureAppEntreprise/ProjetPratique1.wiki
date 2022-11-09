@@ -1,3 +1,11 @@
+# Groupe 6 
+* Thomas Blazy
+* Antonin Lyae
+* Adrien Caubel
+* Erwan Hameury
+* William Queiroga
+* Charles Ptacek
+
 # PP1
 [Diapositives PP1](https://github.com/8INF853-ArchitectureAppEntreprise/ProjetPratique1/files/9711803/PresentationPP1.pdf)
 
