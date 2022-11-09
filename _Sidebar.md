@@ -6,18 +6,18 @@
   * [Storyboard](Storyboard)
 * **PP2**
   * [Introduction](IntroductionPP2)
-  * [Exigences du système](ExigencesSysteme)
+  * Exigences du système
       * [BPMN et Cas d'utilisation V2](BPMNV2)
       * [Liste de exigences fonctionnelles](Fonctionelles)
       * [Scenarios](Scenarios)
       * [Liste de exigences non fonctionnelles](NonFonctionelles)
-  * [Projet d'architecture](Diagrammes2)
+  * Projet d'architecture
        * [Contexte](diagrammeContexte)  
        * [Déploiement](diagrammeDeploiement)  
        * [Composants](diagrammeComposants)  
        * [Architecture](architecture) et [Classes](diagrammeClasses)  
        * [Séquence](diagrammeSequence)  
-  * [Exécution](execution)
+  * Exécution
       * [WBS](WBS)
       * [Feuille de route](FeuilleRoute)
 * **PP3**
