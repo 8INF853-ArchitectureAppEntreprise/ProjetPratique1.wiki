@@ -4,7 +4,7 @@ Afin de mieux comprendre comment les classes suivantes ont été crées il est p
 
 # Les entités
 * Cette couche est la couche centrale et ne dépend d'aucune autre couche
-* Il s'agit des objets métier de base, qui encapsulent les données et la logique métier
+* Il s'agit des objets métiers de bases, qui encapsulent les données et la logique métier
 
 ![entite](https://user-images.githubusercontent.com/24873705/200330434-63f08f4a-a29d-4610-a020-6d47020e9cd5.png)
 
@@ -14,7 +14,7 @@ Afin de mieux comprendre comment les classes suivantes ont été crées il est p
 Pour envoyer des mails où persister des informations en base de données nous allons utiliser des librairies externes. Afin de protéger le coeur de notre application la communication avec la librairie externe se fera à travers un adaptateur.  
 Nous avons choisis cette solution car :
 * Si la librairie externe utilisée modifie son interface alors seule la classe Adaptateur devra être adaptée. La classe `SendMail` reste inchangée
-* Si nous décidons d'utiliser une autre librairie qui ne respecte pas les interfaces JDBC ou SMTP alors seule la classe Adaptateur devra être adaptée. La classe `SendMail` reste inchangée
+* Si nous décidons d'utiliser une autre librairie qui ne respecte pas les interfaces JDBC ou SMTP alors seule la classe Adaptateur devra être adaptée.
 * **Ainsi avec cette option, le coeur restera inchangé quelque soit les choix et directive sur les librairies externes**
 
 
@@ -25,7 +25,7 @@ Le diagramme [BPMN](Diagrammes) créé lors de la précédente itération nous p
 * Gérer les factures
 * Créer un compte
 * Utiliser un compte
-* Créer des transfert d'argent
+* Créer des transferts d'argent
 
 ## Architecture générale d'un UseCase
 Tous les cas d'utilisation : 
