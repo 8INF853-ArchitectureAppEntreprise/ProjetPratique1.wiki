@@ -38,8 +38,7 @@
 * MVP
     * [Architecture Générale](ArchitectureSpring)
     * MicroServices
-      * [Créer un compte](Enregistrement)
-      * [Pouvoir s'authentifier](Connexion)
+      * [Authentification](Enregistrement)
       * [Consulter leur relevé actuel](Consulter)
       * [Envoyer un virement](Transaction)
  
