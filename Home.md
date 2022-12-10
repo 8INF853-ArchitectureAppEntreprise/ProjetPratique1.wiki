@@ -36,8 +36,8 @@
 # PP3
 * [Introduction](IntroductionPP3)
 * MVP
+    * [Architecture Générale](ArchitectureSpring)
     * MicroServices
-      * [Architecture Générale](ArchitectureSpring)
       * [Créer un compte](Enregistrement)
       * [Pouvoir s'authentifier](Connexion)
       * [Consulter leur relevé actuel](Consulter)
