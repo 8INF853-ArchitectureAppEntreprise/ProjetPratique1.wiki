@@ -13,10 +13,11 @@
       * [Liste de exigences non fonctionnelles](NonFonctionelles)
   * Projet d'architecture
        * [Contexte](diagrammeContexte)  
-       * [Déploiement](diagrammeDeploiement)  
-       * [Composants](diagrammeComposants)  
-       * [Architecture](architecture) et [Classes](diagrammeClasses)  
-       * [Séquence](diagrammeSequence)  
+       * MicroServices
+         * [Déploiement](diagrammeDeploiement)  
+         * [Composants](diagrammeComposants)  
+         * [Architecture](architecture) et [Classes](diagrammeClasses)  
+         * [Séquence](diagrammeSequence)  
   * Exécution
       * [WBS](WBS)
       * [Feuille de route](FeuilleRoute)
