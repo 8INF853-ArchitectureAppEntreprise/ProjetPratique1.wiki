@@ -36,9 +36,10 @@
 # PP3
 * [Introduction](IntroductionPP3)
 * MVP
-    * [Architecture Générale](ArchitectureSpring)
-    * [Créer un compte](Enregistrement)
-    * [Pouvoir s'authentifier](Connexion)
-    * [Consulter leur relevé actuel](Consulter)
-    * [Envoyer un virement](Transaction)
+    * MicroServices
+      * [Architecture Générale](ArchitectureSpring)
+      * [Créer un compte](Enregistrement)
+      * [Pouvoir s'authentifier](Connexion)
+      * [Consulter leur relevé actuel](Consulter)
+      * [Envoyer un virement](Transaction)
  
