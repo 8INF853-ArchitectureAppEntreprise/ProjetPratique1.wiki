@@ -36,9 +36,9 @@
 # PP3
 * [Introduction](IntroductionPP3)
 * MVP
-    * [ArchitectureSpring](Architecture Générale)
-    * [Enregistrement](Les clients doivent pouvoir de créer un compte)
-    * [Connexion](Les clients doivent pouvoir s'authentifier)
-    * [Consulter](Les clients doivent pouvoir consulter leur relevé actuel)
-    * [Transaction](Les clients doivent pouvoir envoyer un virement à un autre client)
+    * [Architecture Générale](ArchitectureSpring)
+    * [Créer un compte](Enregistrement)
+    * [Pouvoir s'authentifier](Connexion)
+    * [Consulter leur relevé actuel](Consulter)
+    * [Envoyer un virement](Transaction)
  
