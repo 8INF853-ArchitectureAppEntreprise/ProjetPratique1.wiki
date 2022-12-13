@@ -35,7 +35,9 @@
 
 # PP3
 * [Introduction](IntroductionPP3)
-* MVP
+* Développement
+    * [Jenkins/Maven](Jenkins_Maven) 
+* Architecture
     * [Architecture Générale](ArchitectureSpring)
     * MicroServices
       * [Authentification](Authentification)
