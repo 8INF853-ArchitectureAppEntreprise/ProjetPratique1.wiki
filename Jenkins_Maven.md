@@ -44,3 +44,7 @@ pipeline {
     }
 }
 ```
+
+## Exemple de build
+
+![image](https://user-images.githubusercontent.com/24873705/207201111-7fabc84d-cd76-459d-b155-1db8c6bb635d.png)
