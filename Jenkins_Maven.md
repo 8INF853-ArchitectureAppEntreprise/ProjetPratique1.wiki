@@ -5,9 +5,9 @@ Après avoir installer et configurer le projet, nous créons un `Jenkinsfile` tr
 - Test
 - Installation
 
-On pourrait rajouter facilement les étapes suivante :
-- Déploiement, mais il nous faut un _remote repository_ pour partager notre projet avec les autres développeurs
-- Docker, en mettant en place un système de conteneur pour rendre notre projet facilement déployable
+On pourrait rajouter facilement les étapes suivantes :
+- _Déploiement_, mais il nous faut un _remote repository_ pour partager notre projet avec les autres développeurs
+- _Docker_, en mettant en place un système de conteneur pour rendre notre projet facilement déployable
 
 
 Ci-dessous le `Jenkinsfile` actuel
