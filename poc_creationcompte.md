@@ -47,6 +47,6 @@ Un fois la configuration terminée :
 * Exécuter le script
 
 ### Résultat
-Il nous aura fallu **953 secondes** soit 16 minutes pour réaliser ceci.
-On remarque donc que ce n'est pas viable pour une application bancaire. Une solution serait peut-être de mettre en place plusieurs Dockers avec un LoadBalancer qui redirigerais les requêtes. 
+Il nous aura fallu **953 secondes** soit 16 minutes pour réaliser ceci.  
+On remarque donc que ce n'est pas viable pour une application bancaire. Une solution serait peut-être de mettre en place plusieurs Dockers avec un LoadBalancer qui redirigerais les requêtes.  
 De plus, il faudrait également analysé l'outil utilisé pour la gestion des données (Postgres) pour voir si lui aussi ne ralentit pas les transactions sql.
