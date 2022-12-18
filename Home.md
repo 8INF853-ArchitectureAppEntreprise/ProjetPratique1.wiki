@@ -1,6 +1,6 @@
 # Groupe 6 
 * Thomas Blazy
-* Antonin Lyae
+* Antonin Lyaët
 * Adrien Caubel
 * Erwan Hameury
 * William Queiroga
