@@ -41,6 +41,6 @@
     * [Architecture Générale](ArchitectureSpring)
     * MicroServices
       * [Authentification](Authentification)
-      * [Consulter leur relevé actuel](Consulter)
+      * [Consulter compte bancaire](Consulter)
       * [Envoyer un virement](Transaction)
  
